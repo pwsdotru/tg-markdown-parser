@@ -32,6 +32,8 @@ final class HtmlTest extends TestCase
     public static function examplesProvider(): array
     {
         return [
+          ['00'],
+          ['01'],
           ['02'],
         ];
     }
