@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 echo("Start\n\n");
 
+global $argv;
 global $entities;
 
 require_once(__DIR__ . "/vendor/autoload.php");
