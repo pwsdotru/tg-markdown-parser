@@ -99,7 +99,6 @@ final class ParserTest extends TestCase
     {
         $reflectionClass = new ReflectionClass($obj);
         $method = $reflectionClass->getMethod($methodName);
-        $method->setAccessible(true);
         $method->invoke($obj);
     }
 
@@ -110,7 +109,6 @@ final class ParserTest extends TestCase
     {
         $reflectionClass = new ReflectionClass($obj);
         $property = $reflectionClass->getProperty($propertyName);
-        $property->setAccessible(true);
         return $property->getValue($obj);
     }
 }

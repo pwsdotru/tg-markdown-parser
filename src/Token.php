@@ -9,7 +9,7 @@ class Token
     private int $_offset;
     private int $_length;
     private string $_type;
-    private string $_url;
+    private ?string $_url;
 
     private const SIMPLE = [
         "bold" => "*",
@@ -101,7 +101,7 @@ class Token
         return $this->_type;
     }
 
-    public function getUrl(): string
+    public function getUrl(): ?string
     {
         return $this->_url;
     }
@@ -131,6 +131,6 @@ class Token
 
     protected function buildMarkdownLink(string $text): string
     {
-        return "[" . $text . "](" . $this->_url . ")";
+        return sprintf("[%s](%s)", $text, $this->_url);
     }
 }

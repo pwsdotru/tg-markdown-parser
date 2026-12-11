@@ -68,7 +68,7 @@ final class TextTest extends TestCase
     {
         return [
             ["Test text", "Test", 0, 4],
-            ["Lorem ipsum", "rem ip",2, 6],
+            ["Lorem ipsum", "rem ip", 2, 6],
         ];
     }
 
@@ -79,7 +79,6 @@ final class TextTest extends TestCase
     {
         $reflectionClass = new ReflectionClass($obj);
         $property = $reflectionClass->getProperty($propertyName);
-        $property->setAccessible(true);
         return $property->getValue($obj);
     }
 }

@@ -88,7 +88,6 @@ final class TokenHtmlTest extends TestCase
     {
         $reflectionClass = new ReflectionClass($obj);
         $method = $reflectionClass->getMethod($methodName);
-        $method->setAccessible(true);
         return $method->invoke($obj, $arg);
     }
 }
